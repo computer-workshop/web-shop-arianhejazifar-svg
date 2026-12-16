@@ -366,3 +366,44 @@ h2 {
   font-size: 1.1rem;
   font-weight: 700;
 }
+/* ===== Footer ===== */
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  padding: 40px var(--page-padding) 24px;
+  background-color: #2b2118;
+  color: #e8dfd0;
+}
+
+.site-footer h3 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.site-footer li {
+  margin-bottom: 4px;
+}
+
+.site-footer a {
+  transition: color 0.2s;
+}
+
+.site-footer a:hover {
+  color: #e8b887;
+}
+
+.footer-author a {
+  display: inline-block;
+  margin-top: 8px;
+  text-decoration: underline;
+}
+
+.copyright {
+  grid-column: 1 / -1;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: center;
+  font-size: 0.9rem;
+  color: #b8a994;
+}
