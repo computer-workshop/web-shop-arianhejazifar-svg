@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>خانه | فروشگاه برگ</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="لوگوی فروشگاه برگ">
+      <span>برگ</span>
+    </a>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html" class="active">خانه</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="cart.html">سبد خرید</a></li>
+        <li><a href="orders.html">سفارش‌های من</a></li>
+      </ul>
+    </nav>
+
+    <a href="cart.html" class="cart-icon" aria-label="سبد خرید">
+      <span aria-hidden="true">🛒</span>
+      <span id="cart-count" class="cart-badge">2</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>فروشگاه کتاب برگ</h1>
+        <p>بهترین کتاب‌های ادبیات و تاریخ، با ارسال سریع به سراسر ایران.</p>
+        <a href="products.html" class="btn">مشاهده محصولات</a>
+      </div>
+      <img src="images/hero.svg" alt="قفسه‌ای از کتاب‌های فروشگاه برگ" class="hero-image">
+    </section>
+
+    <section class="categories">
+      <h2>دسته‌بندی‌ها</h2>
+      <div class="category-grid">
+        <a href="products.html" class="category-card">
+          <img src="images/cat-novel.svg" alt="دسته رمان">
+          <h3>رمان</h3>
+        </a>
+        <a href="products.html" class="category-card">
+          <img src="images/cat-poetry.svg" alt="دسته شعر">
+          <h3>شعر</h3>
+        </a>
+        <a href="products.html" class="category-card">
+          <img src="images/cat-history.svg" alt="دسته تاریخ">
+          <h3>تاریخ</h3>
+        </a>
+        <a href="products.html" class="category-card">
+          <img src="images/cat-kids.svg" alt="دسته کودک">
+          <h3>کودک</h3>
+        </a>
+      </div>
+    </section>
+<section class="offers">
+      <h2>پیشنهاد ویژه</h2>
+      <div class="product-grid">
+
+        <article class="product-card" data-id="2" data-category="novel" data-name="بوف کور" data-price="200000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-2.svg" alt="جلد کتاب بوف کور"></a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">بوف کور</a></h3>
+            <p class="card-desc">اثر صادق هدایت</p>
+            <div class="card-price">
+              <del class="old-price">۲۵۰,۰۰۰ تومان</del>
+              <span class="price">۲۰۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="5" data-category="poetry" data-name="هشت کتاب" data-price="320000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-5.svg" alt="جلد کتاب هشت کتاب"></a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">هشت کتاب</a></h3>
+            <p class="card-desc">مجموعه اشعار سهراب سپهری</p>
+            <div class="card-price">
+              <del class="old-price">۴۰۰,۰۰۰ تومان</del>
+              <span class="price">۳۲۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="6" data-category="poetry" data-name="گزیده شاهنامه فردوسی" data-price="280000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-6.svg" alt="جلد کتاب گزیده شاهنامه فردوسی"></a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">گزیده شاهنامه فردوسی</a></h3>
+            <p class="card-desc">برگزیده داستان‌های شاهنامه</p>
+            <div class="card-price">
+              <del class="old-price">۳۵۰,۰۰۰ تومان</del>
+              <span class="price">۲۸۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="8" data-category="history" data-name="تاریخ ایران باستان" data-price="490000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-8.svg" alt="جلد کتاب تاریخ ایران باستان"></a>
+            <span class="discount-badge">۳۰٪ تخفیف</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">تاریخ ایران باستان</a></h3>
+            <p class="card-desc">اثر حسن پیرنیا</p>
+            <div class="card-price">
+              <del class="old-price">۷۰۰,۰۰۰ تومان</del>
+              <span class="price">۴۹۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="featured">
+      <h2>محصولات ویژه</h2>
+      <div class="product-grid">
+
+        <article class="product-card" data-id="1" data-category="novel" data-name="سووشون" data-price="480000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-1.svg" alt="جلد کتاب سووشون"></a>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">سووشون</a></h3>
+            <p class="card-desc">رمانی ماندگار از سیمین دانشور</p>
+            <div class="card-price">
+              <span class="price">۴۸۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+        <article class="product-card" data-id="4" data-category="poetry" data-name="دیوان حافظ" data-price="450000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-4.svg" alt="جلد کتاب دیوان حافظ"></a>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">دیوان حافظ</a></h3>
+            <p class="card-desc">غزل‌های حافظ شیرازی</p>
+            <div class="card-price">
+              <span class="price">۴۵۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="7" data-category="history" data-name="تاریخ بیهقی" data-price="600000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-7.svg" alt="جلد کتاب تاریخ بیهقی"></a>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">تاریخ بیهقی</a></h3>
+            <p class="card-desc">اثر ابوالفضل بیهقی</p>
+            <div class="card-price">
+              <span class="price">۶۰۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="10" data-category="kids" data-name="شازده کوچولو" data-price="180000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-10.svg" alt="جلد کتاب شازده کوچولو"></a>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">شازده کوچولو</a></h3>
+            <p class="card-desc">اثر آنتوان دو سنت‌اگزوپری</p>
+            <div class="card-price">
+              <span class="price">۱۸۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+<section class="features">
+      <h2>چرا فروشگاه برگ؟</h2>
+      <div class="features-list">
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">🚚</span>
+          <h3>ارسال رایگان</h3>
+          <p>برای سفارش‌های بالای ۵۰۰ هزار تومان</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">↩️</span>
+          <h3>ضمانت بازگشت کالا</h3>
+          <p>تا ۷ روز پس از دریافت</p>
+        </div>
+        <div class="feature">
+          <span class="feature-icon" aria-hidden="true">🎧</span>
+          <h3>پشتیبانی ۲۴ ساعته</h3>
+          <p>همیشه پاسخگوی شما هستیم</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="promo-banner">
+      <p>ارسال رایگان برای خریدهای بالای ۵۰۰ هزار تومان</p>
+    </section>
+  </main>
+<footer class="site-footer">
+    <div class="footer-links">
+      <h3>لینک‌های سریع</h3>
+      <ul>
+        <li><a href="index.html">خانه</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="cart.html">سبد خرید</a></li>
+        <li><a href="orders.html">سفارش‌های من</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-author">
+      <h3>سازنده وب‌سایت</h3>
+      <p>آرین حجازی‌ فر</p>
+      <p>شماره دانشجویی: 405521207</p>
+      <a href="[https://github.com/computer-workshop/web-shop-arianhejazifar-svg.git]" target="_blank" rel="noopener">صفحه گیت‌هاب</a>
+    </div>
+
+    <p class="copyright">© ۱۴۰۵ فروشگاه برگ. تمامی حقوق محفوظ است.</p>
+  </footer>
+</body>
+</html>
