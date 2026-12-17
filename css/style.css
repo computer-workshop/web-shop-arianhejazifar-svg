@@ -503,3 +503,127 @@ h2 {
   margin-top: 0;
   margin-bottom: 48px;
 }
+/* ===== Product details page ===== */
+.product-detail {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+  margin-top: 16px;
+  padding: 24px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.detail-image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background-color: #f1e9dc;
+  border-radius: var(--radius);
+}
+
+.detail-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.detail-info h1 {
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+
+.detail-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.availability {
+  padding: 2px 14px;
+  background-color: #e6f4ea;
+  color: #1e7e34;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.option-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 240px;
+}
+
+.option-row label {
+  font-weight: 700;
+}
+
+.option-row select,
+.option-row input {
+  width: 100%;
+  padding: 10px 14px;
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-family: inherit;
+  font-size: 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.option-row select:focus,
+.option-row input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(139, 94, 60, 0.2);
+}
+
+.detail-info .add-to-cart {
+  width: auto;
+  padding: 12px 40px;
+  text-align: center;
+}
+
+.detail-extra {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px;
+}
+
+.description p {
+  color: var(--color-muted);
+}
+
+.specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.specs-table th,
+.specs-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-border);
+  text-align: right;
+}
+
+.specs-table th {
+  width: 35%;
+  background-color: #f1e9dc;
+  font-weight: 700;
+}
+
+.related {
+  margin-bottom: 48px;
+}
+
+@media (max-width: 768px) {
+  .product-detail,
+  .detail-extra {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سووشون | فروشگاه برگ</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <img src="images/logo.svg" alt="لوگوی فروشگاه برگ">
+      <span>برگ</span>
+    </a>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">خانه</a></li>
+        <li><a href="products.html" class="active">محصولات</a></li>
+        <li><a href="cart.html">سبد خرید</a></li>
+        <li><a href="orders.html">سفارش‌های من</a></li>
+      </ul>
+    </nav>
+
+    <a href="cart.html" class="cart-icon" aria-label="سبد خرید">
+      <span aria-hidden="true">🛒</span>
+      <span id="cart-count" class="cart-badge">2</span>
+    </a>
+  </header>
+
+  <main>
+    <nav class="breadcrumb" aria-label="مسیر صفحه">
+      <a href="index.html">خانه</a>
+      <span aria-hidden="true">/</span>
+      <a href="products.html">محصولات</a>
+      <span aria-hidden="true">/</span>
+      <span>سووشون</span>
+    </nav>
+
+    <section class="product-detail">
+      <div class="detail-image">
+        <img src="images/book-1.svg" alt="جلد کتاب سووشون">
+      </div>
+
+      <div class="detail-info">
+        <h1>سووشون</h1>
+        <p class="detail-price">۴۸۰,۰۰۰ تومان</p>
+        <p class="availability">موجود در انبار</p>
+
+        <div class="option-row">
+          <label for="cover">نوع جلد</label>
+          <select id="cover" name="cover">
+            <option value="paperback">شومیز</option>
+            <option value="hardcover">گالینگور</option>
+          </select>
+        </div>
+
+        <div class="option-row">
+          <label for="quantity">تعداد</label>
+          <input type="number" id="quantity" name="quantity" min="1" value="1">
+        </div>
+
+        <a href="cart.html" class="btn add-to-cart">افزودن به سبد</a>
+      </div>
+    </section>
+    <section class="detail-extra">
+      <div class="description">
+        <h2>توضیحات</h2>
+        <p>سووشون نخستین رمان سیمین دانشور است که در سال ۱۳۴۸ منتشر شد. ماجرای آن در دهه ۱۳۲۰ و همزمان با اشغال ایران توسط متفقین می‌گذرد و محور آن زندگی زری و یوسف است. این کتاب یکی از شناخته‌شده‌ترین رمان‌های ادبیات داستانی فارسی به شمار می‌رود.</p>
+      </div>
+
+      <div class="specs">
+        <h2>مشخصات</h2>
+        <table class="specs-table">
+          <caption class="visually-hidden">مشخصات کتاب سووشون</caption>
+          <tbody>
+            <tr>
+              <th scope="row">نویسنده</th>
+              <td>سیمین دانشور</td>
+            </tr>
+            <tr>
+              <th scope="row">ناشر</th>
+              <td>خوارزمی</td>
+            </tr>
+            <tr>
+              <th scope="row">اولین انتشار</th>
+              <td>۱۳۴۸</td>
+            </tr>
+            <tr>
+              <th scope="row">زبان</th>
+              <td>فارسی</td>
+            </tr>
+            <tr>
+              <th scope="row">دسته‌بندی</th>
+              <td>رمان</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="related">
+      <h2>محصولات مشابه</h2>
+      <div class="product-grid">
+
+        <article class="product-card" data-id="2" data-category="novel" data-name="بوف کور" data-price="200000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-2.svg" alt="جلد کتاب بوف کور"></a>
+            <span class="discount-badge">۲۰٪ تخفیف</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">بوف کور</a></h3>
+            <p class="card-desc">اثر صادق هدایت</p>
+            <div class="card-price">
+              <del class="old-price">۲۵۰,۰۰۰ تومان</del>
+              <span class="price">۲۰۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="3" data-category="novel" data-name="شازده احتجاب" data-price="220000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-3.svg" alt="جلد کتاب شازده احتجاب"></a>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">شازده احتجاب</a></h3>
+            <p class="card-desc">رمانی از هوشنگ گلشیری</p>
+            <div class="card-price">
+              <span class="price">۲۲۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+        <article class="product-card" data-id="4" data-category="poetry" data-name="دیوان حافظ" data-price="450000">
+          <div class="card-image">
+            <a href="product.html"><img src="images/book-4.svg" alt="جلد کتاب دیوان حافظ"></a>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title"><a href="product.html">دیوان حافظ</a></h3>
+            <p class="card-desc">غزل‌های حافظ شیرازی</p>
+            <div class="card-price">
+              <span class="price">۴۵۰,۰۰۰ تومان</span>
+            </div>
+            <button type="button" class="btn add-to-cart">افزودن به سبد</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <h3>لینک‌های سریع</h3>
+      <ul>
+        <li><a href="index.html">خانه</a></li>
+        <li><a href="products.html">محصولات</a></li>
+        <li><a href="cart.html">سبد خرید</a></li>
+        <li><a href="orders.html">سفارش‌های من</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-author">
+      <h3>سازنده وب‌سایت</h3>
+      <p>آرین حجازی‌فر</p>
+      <p>شماره دانشجویی: 405521207</p>
+      <a href="[https://github.com/computer-workshop/web-shop-arianhejazifar-svg.git]" target="_blank" rel="noopener">صفحه گیت‌هاب</a>
+    </div>
+
+    <p class="copyright">© ۱۴۰۵ فروشگاه برگ. تمامی حقوق محفوظ است.</p>
+  </footer>
+
+</body>
+</html>
