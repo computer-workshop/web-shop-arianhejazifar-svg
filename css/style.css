@@ -1116,3 +1116,43 @@ h2 {
     font-size: 1.4rem;
   }
 }
+/* ===== Responsive fixes ===== */
+body {
+  overflow-wrap: break-word;
+}
+
+.breadcrumb {
+  flex-wrap: wrap;
+}
+
+@media (max-width: 480px) {
+  .site-header {
+    padding: 10px 16px;
+    gap: 8px;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .nav-list {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 14px;
+  }
+
+  .option-row {
+    max-width: none;
+  }
+
+  .detail-info .add-to-cart,
+  .form-actions .btn,
+  .success-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .specs-table th {
+    width: 40%;
+  }
+}
