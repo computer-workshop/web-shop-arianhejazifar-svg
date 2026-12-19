@@ -1197,3 +1197,12 @@ body {
     padding: 10px 0;
   }
 }
+
+/* ===== States used by JavaScript ===== */
+.hidden {
+  display: none !important;
+}
+
+#cart-empty.active {
+  display: block;
+}
