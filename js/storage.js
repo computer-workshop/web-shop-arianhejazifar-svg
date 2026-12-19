@@ -41,3 +41,26 @@ function updateCartCount() {
 }
 
 updateCartCount();
+
+function addToCart(product, qty) {
+  const amount = qty || 1;
+  const cart = getCart();
+
+  const existing = cart.find(function (item) {
+    return item.id === product.id;
+  });
+
+  if (existing) {
+    existing.qty += amount;
+  } else {
+    cart.push({
+      id: product.id,
+      name: product.name,
+      price: product.price,
+      image: product.image,
+      qty: amount
+    });
+  }
+
+  saveCart(cart);
+}
