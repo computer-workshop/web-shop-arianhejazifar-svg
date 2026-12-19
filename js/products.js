@@ -1,10 +1,13 @@
 function getProductFromCard(card) {
   const img = card.querySelector("img");
+  const desc = card.querySelector(".card-desc");
   return {
     id: Number(card.dataset.id),
     name: card.dataset.name,
     price: Number(card.dataset.price),
-    image: img.getAttribute("src")
+    category: card.dataset.category,
+    image: img.getAttribute("src"),
+    description: desc ? desc.textContent : ""
   };
 }
 
@@ -17,4 +20,11 @@ productCards.forEach(function (card) {
       addToCart(getProductFromCard(card));
     });
   }
+
+  const links = card.querySelectorAll("a");
+  links.forEach(function (link) {
+    link.addEventListener("click", function () {
+      saveSelectedProduct(getProductFromCard(card));
+    });
+  });
 });
