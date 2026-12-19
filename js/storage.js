@@ -72,3 +72,17 @@ function formatNumber(number) {
 function formatPrice(number) {
   return formatNumber(number) + " تومان";
 }
+
+const SELECTED_KEY = "selectedProduct";
+
+function saveSelectedProduct(product) {
+  localStorage.setItem(SELECTED_KEY, JSON.stringify(product));
+}
+
+function getSelectedProduct() {
+  try {
+    return JSON.parse(localStorage.getItem(SELECTED_KEY));
+  } catch (error) {
+    return null;
+  }
+}
