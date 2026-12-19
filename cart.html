@@ -58,37 +58,6 @@
 
       <section class="cart-section">
         <div id="cart-items">
-
-          <div class="cart-item" data-id="1">
-            <img src="images/book-1.svg" alt="جلد کتاب سووشون" class="cart-item-image">
-            <div class="cart-item-info">
-              <h3 class="cart-item-name">سووشون</h3>
-              <p class="cart-item-price">۴۸۰,۰۰۰ تومان</p>
-            </div>
-            <div class="qty-control">
-              <button type="button" class="qty-btn" aria-label="کاهش تعداد">−</button>
-              <span class="qty-value">1</span>
-              <button type="button" class="qty-btn" aria-label="افزایش تعداد">+</button>
-            </div>
-            <p class="cart-item-total">۴۸۰,۰۰۰ تومان</p>
-            <button type="button" class="remove-btn" aria-label="حذف سووشون از سبد">حذف</button>
-          </div>
-
-          <div class="cart-item" data-id="2">
-            <img src="images/book-2.svg" alt="جلد کتاب بوف کور" class="cart-item-image">
-            <div class="cart-item-info">
-              <h3 class="cart-item-name">بوف کور</h3>
-              <p class="cart-item-price">۲۰۰,۰۰۰ تومان</p>
-            </div>
-            <div class="qty-control">
-              <button type="button" class="qty-btn" aria-label="کاهش تعداد">−</button>
-              <span class="qty-value">2</span>
-              <button type="button" class="qty-btn" aria-label="افزایش تعداد">+</button>
-            </div>
-            <p class="cart-item-total">۴۰۰,۰۰۰ تومان</p>
-            <button type="button" class="remove-btn" aria-label="حذف بوف کور از سبد">حذف</button>
-          </div>
-
         </div>
 
         <div id="cart-empty" class="empty-state">
@@ -103,7 +72,7 @@
         <h2>خلاصه سفارش</h2>
         <div class="summary-row">
           <span>جمع اقلام</span>
-          <span>۸۸۰,۰۰۰ تومان</span>
+          <span data-summary="subtotal">۸۸۰,۰۰۰ تومان</span>
         </div>
         <div class="summary-row">
           <span>هزینه ارسال</span>
@@ -145,6 +114,7 @@
   </footer>
 
 <script src="js/storage.js"></script>\n  <script src="js/menu.js"></script>
+  <script src="js/cart.js"></script>
 
 </body>
 </html>
