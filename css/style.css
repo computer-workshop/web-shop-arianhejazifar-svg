@@ -1224,3 +1224,11 @@ body {
 #orders-empty.active {
   display: block;
 }
+
+/* ===== Search ===== */
+.search-empty {
+  text-align: center;
+  padding: 24px 0;
+  color: #6b6b6b;
+  font-weight: 600;
+}
